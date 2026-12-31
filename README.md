@@ -25,7 +25,7 @@ Real data never tells you the true effect. `causalsim` builds datasets where you
 pip install causalsim
 ```
 
-Requires Python 3.9+, NumPy, pandas and SciPy. For the development version:
+Requires Python 3.10+, NumPy, pandas and SciPy. For the development version:
 
 ```bash
 git clone https://github.com/dmaduabum/causalsim.git

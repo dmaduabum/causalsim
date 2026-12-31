@@ -6,7 +6,7 @@
 pip install causalsim
 ```
 
-Requires Python 3.9 or later. The only dependencies are NumPy, pandas and SciPy.
+Requires Python 3.10 or later. The only dependencies are NumPy, pandas and SciPy.
 
 To install the development version:
 

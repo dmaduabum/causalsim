@@ -19,7 +19,7 @@ First release on PyPI. **Renamed from `causaldata` to `causalsim`**, because `ca
 - An inconsistent correlation matrix is repaired to the nearest valid one with a warning, instead of being passed silently to the sampler.
 - Covariates must be added before treatments and outcomes.
 - Packaging moved to `pyproject.toml`. The `setup.py` placeholders and the machine-specific `requirements.txt` are gone.
-- Requires Python 3.9+.
+- Requires Python 3.10+ (3.9 reached end-of-life in October 2025).
 
 ### Fixed
 - Clearer errors for unknown variable names, invalid ordinal probabilities and bad bounds.
