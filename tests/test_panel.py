@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from causaldata import MixedSimulator, PanelSimulator
+from causalsim import MixedSimulator, PanelSimulator
 
 
 def twfe_did(df, y="y"):

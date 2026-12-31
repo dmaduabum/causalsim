@@ -1,9 +1,9 @@
-# causaldata/tests/test_mixed_simulator.py
+# causalsim/tests/test_mixed_simulator.py
 
 import pytest
 import numpy as np
 import pandas as pd
-from causaldata import MixedSimulator
+from causalsim import MixedSimulator
 
 def test_basic_generation():
     """Test basic data generation"""

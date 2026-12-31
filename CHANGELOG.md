@@ -2,6 +2,8 @@
 
 ## 0.2.0
 
+First release on PyPI. **Renamed from `causaldata` to `causalsim`**, because `causaldata` is already taken on PyPI by an unrelated package of example datasets. Change `import causaldata` to `import causalsim`; the API is unchanged.
+
 ### Added
 - `add_treatment`: binary treatments with logistic propensities, calibrated to a target share treated.
 - `add_outcome`: continuous or binary outcomes with constant or heterogeneous (`effect_modifiers`) treatment effects. After `generate()`, `sim.truth` holds propensities, potential outcomes, individual effects, ATE, ATT and ATC.

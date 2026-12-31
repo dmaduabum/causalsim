@@ -2,7 +2,7 @@ import numpy as np
 import pytest
 from scipy import stats
 
-from causaldata import MixedSimulator, power_analysis
+from causalsim import MixedSimulator, power_analysis
 
 
 def diff_in_means(df):

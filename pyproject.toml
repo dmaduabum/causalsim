@@ -1,35 +1,44 @@
 [build-system]
-requires = ["setuptools>=61", "wheel"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "causaldata"
+name = "causalsim"
 version = "0.2.0"
 description = "Easy data simulation for causal inference researchers"
 readme = "README.md"
-license = { text = "MIT" }
-authors = [{ name = "Dili Maduabum", email = "maduabum@umich.edu" }]
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Dili Maduabum", email = "maduabumdili@gmail.com" }]
 requires-python = ">=3.9"
 dependencies = ["numpy>=1.20", "pandas>=1.3", "scipy>=1.7"]
 keywords = ["causal inference", "simulation", "power analysis", "difference-in-differences", "gaussian copula"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Science/Research",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Scientific/Engineering :: Information Analysis",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=7", "pytest-cov>=3", "statsmodels>=0.13"]
+dev = ["pytest>=7", "pytest-cov>=3", "build", "twine"]
+docs = ["mkdocs-material>=9.5", "mkdocstrings[python]>=0.25"]
 
 [project.urls]
-Homepage = "https://github.com/dmaduabum/causaldata"
-Issues = "https://github.com/dmaduabum/causaldata/issues"
+Homepage = "https://github.com/dmaduabum/causalsim"
+Documentation = "https://dmaduabum.github.io/causalsim/"
+Changelog = "https://github.com/dmaduabum/causalsim/blob/main/CHANGELOG.md"
+Issues = "https://github.com/dmaduabum/causalsim/issues"
 
 [tool.setuptools.packages.find]
-include = ["causaldata*"]
+include = ["causalsim*"]
 
 [tool.pytest.ini_options]
 addopts = "--doctest-modules"
-testpaths = ["tests", "causaldata"]
+testpaths = ["tests", "causalsim"]

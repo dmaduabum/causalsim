@@ -1,5 +1,5 @@
 """
-causaldata: easy data simulation for causal inference
+causalsim: easy data simulation for causal inference
 =====================================================
 
 Simulate realistic data with known causal effects, for power analysis,
@@ -14,7 +14,7 @@ PanelSimulator : balanced panels with block or staggered adoption and
 
 Example
 -------
->>> from causaldata import MixedSimulator
+>>> from causalsim import MixedSimulator
 >>> sim = (MixedSimulator(n=1000)
 ...        .add_continuous("income", mean=50000, std=15000)
 ...        .add_binary("female", prob=0.5)

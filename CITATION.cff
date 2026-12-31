@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "causalsim: Simulated data with known causal effects"
+abstract: >-
+  A Python package for simulating data with known causal effects:
+  correlated mixed-type covariates through a Gaussian copula, treatments with
+  selection, outcomes with heterogeneous effects, missing-data mechanisms,
+  staggered-adoption panels, and simulation-based power analysis.
+type: software
+authors:
+  - family-names: Maduabum
+    given-names: Dili
+    email: maduabumdili@gmail.com
+version: 0.2.0
+date-released: 2026-12-31
+license: MIT
+repository-code: "https://github.com/dmaduabum/causalsim"
+url: "https://dmaduabum.github.io/causalsim/"
+keywords:
+  - causal inference
+  - simulation
+  - power analysis
+  - difference-in-differences
+  - Gaussian copula

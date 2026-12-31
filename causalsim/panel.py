@@ -30,7 +30,7 @@ class PanelSimulator:
 
     Examples
     --------
-    >>> from causaldata import MixedSimulator, PanelSimulator
+    >>> from causalsim import MixedSimulator, PanelSimulator
     >>> cov = MixedSimulator().add_continuous("size", mean=0, std=1)
     >>> panel = PanelSimulator(n_units=200, n_periods=8, covariates=cov)
     >>> _ = panel.set_treatment("staggered", treated_share=0.6,

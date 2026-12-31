@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from causaldata import MixedSimulator
+from causalsim import MixedSimulator
 
 
 def base(n=40000):

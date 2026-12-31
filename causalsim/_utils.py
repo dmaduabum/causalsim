@@ -1,4 +1,4 @@
-"""Small numerical helpers shared across causaldata modules."""
+"""Small numerical helpers shared across causalsim modules."""
 
 import warnings
 

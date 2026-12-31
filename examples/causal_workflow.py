@@ -7,7 +7,7 @@ Run with:  python examples/causal_workflow.py
 import numpy as np
 from scipy import stats
 
-from causaldata import MixedSimulator, PanelSimulator, power_analysis
+from causalsim import MixedSimulator, PanelSimulator, power_analysis
 
 # 1. Observational data with confounding and heterogeneous effects -------------
 sim = (

@@ -3,7 +3,7 @@ import warnings
 import numpy as np
 import pytest
 
-from causaldata import MixedSimulator
+from causalsim import MixedSimulator
 
 
 def make_sim(n=20000):

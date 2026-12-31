@@ -1,8 +1,14 @@
-# causaldata
+# causalsim
+
+[![Tests](https://github.com/dmaduabum/causalsim/actions/workflows/tests.yml/badge.svg)](https://github.com/dmaduabum/causalsim/actions/workflows/tests.yml)
+[![PyPI](https://img.shields.io/pypi/v/causalsim.svg)](https://pypi.org/project/causalsim/)
+[![Python](https://img.shields.io/pypi/pyversions/causalsim.svg)](https://pypi.org/project/causalsim/)
+[![Docs](https://img.shields.io/badge/docs-online-1F5C5A.svg)](https://dmaduabum.github.io/causalsim/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Simulated data with known causal effects, for power analysis, testing estimators and debugging code.**
 
-Real data never tells you the true effect. `causaldata` builds datasets where you set the effect yourself, so you can check whether an estimator recovers it, how much power a design has, and what breaks when assumptions fail.
+Real data never tells you the true effect. `causalsim` builds datasets where you set the effect yourself, so you can check whether an estimator recovers it, how much power a design has, and what breaks when assumptions fail.
 
 ## What it does
 
@@ -16,23 +22,25 @@ Real data never tells you the true effect. `causaldata` builds datasets where yo
 ## Installation
 
 ```bash
-pip install git+https://github.com/dmaduabum/causaldata.git
+pip install causalsim
 ```
 
-Or, for development:
+Requires Python 3.9+, NumPy, pandas and SciPy. For the development version:
 
 ```bash
-git clone https://github.com/dmaduabum/causaldata.git
-cd causaldata
+git clone https://github.com/dmaduabum/causalsim.git
+cd causalsim
 pip install -e ".[dev]"
 ```
 
-Requires Python 3.9+, NumPy, pandas and SciPy.
+> Formerly `causaldata`, renamed because that name is taken on PyPI by an unrelated package.
+
+**Documentation:** https://dmaduabum.github.io/causalsim/
 
 ## Quick start
 
 ```python
-from causaldata import MixedSimulator
+from causalsim import MixedSimulator
 
 sim = (
     MixedSimulator(n=2000)
@@ -76,7 +84,7 @@ Treatment coefficients are on the log-odds scale. For binary outcomes, `effect` 
 ## Panels and staggered adoption
 
 ```python
-from causaldata import MixedSimulator, PanelSimulator
+from causalsim import MixedSimulator, PanelSimulator
 
 panel = (
     PanelSimulator(n_units=500, n_periods=10,
@@ -104,7 +112,7 @@ Staggered adoption with growing effects is the textbook setting where two-way fi
 
 ```python
 from scipy import stats
-from causaldata import MixedSimulator, power_analysis
+from causalsim import MixedSimulator, power_analysis
 
 def ttest(df):
     a, b = df.loc[df.d == 1, "y"], df.loc[df.d == 0, "y"]
@@ -141,12 +149,14 @@ Runs the unit tests and the docstring examples.
 
 ## Citation
 
+Use GitHub's **Cite this repository** button, or:
+
 ```bibtex
-@software{causaldata,
+@software{causalsim,
   author = {Maduabum, Dili},
-  title  = {causaldata: Easy Data Simulation for Causal Inference},
+  title  = {causalsim: Simulated data with known causal effects},
   year   = {2026},
-  url    = {https://github.com/dmaduabum/causaldata}
+  url    = {https://github.com/dmaduabum/causalsim}
 }
 ```
 
@@ -156,4 +166,4 @@ MIT. See [LICENSE](LICENSE).
 
 ## Contact
 
-Dili Maduabum, maduabum@umich.edu
+Dili Maduabum, maduabumdili@gmail.com
